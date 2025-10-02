@@ -33,12 +33,12 @@ const Professional = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 p-5">
                              {professional.map((profession, idx) => (
                                <motion.div
-                               initial={{ opacity:0, y:-50 }}
+                               initial={{ opacity:0, y:-10 }}
         whileInView={{ opacity:1, y:0}}
         transition={{
           type: "spring",
-          stiffness: 100,
-          delay: 0.3,
+          stiffness: 20,
+          delay: 0.1,
           damping: 20,
         }}
                                  key={idx}

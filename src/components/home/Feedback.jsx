@@ -32,9 +32,9 @@ setIndex((prev) => (prev - 1 + reviewdata.length) % reviewdata.length);
             <AnimatePresence mode="wait">
             <motion.div
             key={reviewdata[index].id}
-            initial={{ x: 100, opacity: 0 }}
+            initial={{ x: 50, opacity: 0 }}
             animate={{ x: 0, opacity: 1 }}
-            exit={{ x: -100, opacity: 0 }}
+            exit={{ x: -50, opacity: 0 }}
             transition={{ duration: 0.6 }}
             className="bg-white flex flex-row rounded-xl  relative border-t-6 border-t-blue-500 border-r-6 p-4 border-r-blue-500"
             >
